@@ -1,0 +1,6 @@
+{
+  "name": "NEET Essay",
+  "description": "NEET mock tests with post-test analysis and detailed solutions, 10-year PYQs (2016-2025) for Biology, Chemistry and Physics, and high-yield Botany and Zoology highlights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,30 @@
+<resources>
+    <string name="app_name">NEET Essay</string>
+    <string name="app_tagline">मॉक टेस्ट • 10 वर्ष PYQ • प्रमुख हाइलाइट्स</string>
+    <string name="nav_home">होम</string>
+    <string name="nav_tests">टेस्ट</string>
+    <string name="nav_pyq">PYQs</string>
+    <string name="nav_highlights">नोट्स</string>
+    <string name="marking_scheme">+4 सही  •  -1 गलत  •  0 छोड़ा</string>
+    <string name="section_quick_actions">अध्ययन केंद्र</string>
+    <string name="section_recent_tests">हाल के टेस्ट विश्लेषण</string>
+    <string name="section_daily_pearl">आज का NCERT सूत्र</string>
+    <string name="action_start_mock">मॉक टेस्ट दें</string>
+    <string name="action_browse_pyq">10-वर्ष PYQs</string>
+    <string name="action_botany_notes">वनस्पति नोट्स</string>
+    <string name="action_zoology_notes">जन्तु नोट्स</string>
+    <string name="empty_tests_title">अभी कोई टेस्ट नहीं दिया गया</string>
+    <string name="empty_tests_body">विस्तृत स्कोर विश्लेषण और हल देखने के लिए अपना पहला मॉक टेस्ट या 10-वर्ष PYQ पेपर दें।</string>
+    <string name="empty_pyq_title">कोई प्रश्न नहीं मिला</string>
+    <string name="empty_pyq_body">कृपया खोज शब्द बदलें या कोई दूसरा वर्ष या विषय फ़िल्टर चुनें।</string>
+    <string name="empty_highlights_title">कोई हाइलाइट नहीं मिला</string>
+    <string name="empty_highlights_body">सभी अध्याय देखने के लिए खोज साफ करें या सहेजे गए फ़िल्टर को बंद करें।</string>
+    <string name="cd_app_hero">NEET Essay वैज्ञानिक अध्ययन चित्र</string>
+    <string name="cd_botany_banner">वनस्पति विज्ञान पादप कोशिका चित्र</string>
+    <string name="cd_zoology_banner">जन्तु विज्ञान DNA चित्र</string>
+    <string name="cd_bookmark">बुकमार्क बदलें</string>
+    <string name="cd_back">वापस जाएं</string>
+    <string name="cd_palette">प्रश्न पैलेट खोलें</string>
+    <string name="cd_timer">टेस्ट टाइमर</string>
+    <string name="cd_revised">अध्याय दोहराया गया चिह्नित करें</string>
+</resources>
